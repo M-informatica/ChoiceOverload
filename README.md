@@ -17,7 +17,7 @@ Klantwens: Makkelijk films vinden naar zijn wensen.
 - [D) Klantvraag en ontwerp](https://github.com/M-informatica/ChoiceOverload/issues/6)
 - [E) Bouw en eerste tests](https://github.com/TEAM/REPO/issues/NUMMER-E)
 - [I) Verbetering en hertests](https://github.com/TEAM/REPO/issues/NUMMER-I)
-- [M) Uitleg en samenwerking](https://github.com/TEAM/REPO/issues/NUMMER-M)
+- [M) Uitleg en samenwerking](https://github.com/M-informatica/ChoiceOverload/issues/21#issue-6792668537)
 
 ## Zo gebruik je het
 1. [Waar begin je?]
