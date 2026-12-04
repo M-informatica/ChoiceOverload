@@ -10,8 +10,9 @@
  # [ChoiceOverload]
 
 ## Klantwens
-[Wie is de klant en wat wil die kunnen doen?]
-
+Klant: Iedereen die keuzestress heeft met films kiezen
+Benaderde klant: Danny Kortekaas
+Klantwens: Makkelijk films vinden naar zijn wensen.
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/M-informatica/ChoiceOverload/issues/6)
 - [E) Bouw en eerste tests](https://github.com/TEAM/REPO/issues/NUMMER-E)
