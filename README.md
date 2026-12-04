@@ -15,15 +15,13 @@ Benaderde klant: Danny Kortekaas
 Klantwens: Makkelijk films vinden naar zijn wensen.
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/M-informatica/ChoiceOverload/issues/6)
-- [E) Bouw en eerste tests](https://github.com/TEAM/REPO/issues/NUMMER-E)
-- [I) Verbetering en hertests](https://github.com/TEAM/REPO/issues/NUMMER-I)
+- [E) Bouw en eerste tests](https://github.com/M-informatica/ChoiceOverload/issues/13#issue-6792447166)
+- [I) Verbetering en hertests](https://github.com/M-informatica/ChoiceOverload/issues/17#issue-6792581312)
 - [M) Uitleg en samenwerking](https://github.com/M-informatica/ChoiceOverload/issues/21#issue-6792668537)
 
 ## Zo gebruik je het
-1. [Waar begin je?]
-2. [Wat doe je en wat zie je daarna?]
+1. Begin met strategie issue aanpakken
+2. Start aanpak met behulp van Gemini, zie vooruitgang in deployments
 
 ## Code en demo
-- [Broncode](https://github.com/TEAM/REPO)
-- [Open de demo](https://JULLIE-DEMO)
-
+nog n.v.t.
