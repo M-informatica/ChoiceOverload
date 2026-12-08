@@ -930,6 +930,16 @@
             modal.classList.add('hidden');
             document.body.style.overflow = 'auto';
         }
-    </script>
+    <// Haalt automatisch de films en rijen uit Google Sheets op via Code.gs
+if (typeof google !== 'undefined' && google.script) {
+    google.script.run.withSuccessHandler(function(data) {
+        console.log("Data uit Google Sheets geladen:", data);
+        // Overschrijf de lokale lijst met de films uit Google Sheets
+        if (data.films && data.films.length > 0) {
+            moviesDatabase.length = 0;
+            moviesDatabase.push(...data.films);
+        }
+    }).getSheetData();
+}>
 </body>
 </html>
