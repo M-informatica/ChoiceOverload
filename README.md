@@ -30,5 +30,5 @@ Klantwens: Makkelijk films vinden naar zijn wensen.
 4. **Situatie 2 (Verrassingsfilm kiezen):** Klik boven de filterbalk op de gele knop **Randomizer — Kies een verrassingsfilm!**. Na de cadeau-animatie opent er direct een willekeurige film uit onze database.
 
 ## Code en demo
-Code: index.html
+Code: [index.html](https://github.com/M-informatica/ChoiceOverload/blob/1d8f94f1aac8e58b987dc6cbb18b13ad301954a8/index.html)
 Demo: https://m-informatica.github.io/ChoiceOverload/
