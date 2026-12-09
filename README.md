@@ -31,4 +31,4 @@ Klantwens: Makkelijk films vinden naar zijn wensen.
 
 ## Code en demo
 Code: index.html
-Demo: 
+Demo: https://m-informatica.github.io/ChoiceOverload/
